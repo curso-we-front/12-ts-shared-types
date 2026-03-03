@@ -1,0 +1,9 @@
+{
+  "name": "12-ts-shared-types",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces",
+    "build": "npm run build -w packages/shared"
+  }
+}
